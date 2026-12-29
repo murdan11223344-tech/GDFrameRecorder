@@ -1,0 +1,25 @@
+{
+  "geode": "v6.0.0",
+  "gd": {
+    "android": "2.2.145"
+  },
+  "id": "frame.recorder.replayer",
+  "name": "GD Frame Recorder & Replayer",
+  "version": "v0.1.0",
+  "developer": "Local Project",
+  "description": "Prototype in-game control panel and frame/input recorder for Geometry Dash Android.",
+  "tags": [
+    "offline",
+    "utility"
+  ],
+  "settings": {
+    "sample-interval": {
+      "name": "Sample interval",
+      "description": "Record one state sample every N PlayLayer updates.",
+      "type": "int",
+      "default": 1,
+      "min": 1,
+      "max": 10
+    }
+  }
+}
